@@ -27,6 +27,8 @@ if (Object.keys(emptyObj).length === 0) {
 // It looks at the value on its left: if that value is null or undefined (missing/empty), it falls back to the value on its right.
 // Otherwise, it keeps the left value.
 
+// isse use krte hai cuz we dont want null in our code, so agar null aaye toh uske jagah koi aur function ya value aajaye
+
 let val1; 
 val1 = 5 ?? 10
 val1 = null ?? 10
